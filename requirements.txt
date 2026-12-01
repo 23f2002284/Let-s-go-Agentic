@@ -1,0 +1,6 @@
+# Dependencies for Agentic Concepts exploration with Gemini & LangChain/LangGraph
+langchain-google-genai
+langgraph
+langchain-core
+pydantic
+python-dotenv
