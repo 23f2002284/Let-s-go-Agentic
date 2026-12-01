@@ -1,0 +1,3 @@
+- A webhook timeout incident (INC-104) was observed in eu-west-1.
+- Key rotation grace period (INC-105) was confirmed at 24 hours.
+- Q1 priorities include shipping structured logging, hardening sandbox file tools, and launching the MCP server.

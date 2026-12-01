@@ -1,0 +1,1 @@
+{"ts": "2026-12-01T16:37:45.505975+00:00", "task_domain": "PulseAPI-events", "outcome": "failure", "lesson_learned": "PulseAPI requires the secret key to be sent in the 'X-Pulse-Key' header, not 'Authorization: Bearer'.", "pitfall_to_avoid": "Sending the API key in the 'Authorization: Bearer' header for PulseAPI endpoints."}

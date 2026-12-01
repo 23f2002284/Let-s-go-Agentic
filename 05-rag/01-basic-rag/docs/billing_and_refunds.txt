@@ -1,0 +1,16 @@
+PulseAPI Billing and Refund Policy
+===================================
+
+1. Billing Cycle
+Invoices are generated on the 1st of every month at 00:00 UTC. Usage overages from the previous month are billed on the same invoice.
+
+2. Plan Pricing & Overages
+- Free Sandbox: $0/month (up to 10,000 events)
+- Starter Plan: $29/month (includes 250,000 events)
+- Pro Plan: $149/month (includes 2,000,000 events)
+Additional events beyond your monthly allowance are billed at $0.002 per extra request (or $2.00 per 1,000 events).
+
+3. Refund Rules
+- Monthly plans: Non-refundable once the billing period begins; canceling stops renewal for the next month.
+- Annual plans: Eligible for a full refund within 14 calendar days of initial purchase or renewal. After 14 days, annual plans are non-refundable.
+To request an annual refund, email billing@pulseapi.example with your workspace ID.

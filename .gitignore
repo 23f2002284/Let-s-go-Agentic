@@ -21,3 +21,10 @@ env/
 # Operating System
 .DS_Store
 Thumbs.db
+
+# Vector DBs
+chroma_db/
+*.sqlite3
+
+# Test cache
+.pytest_cache/

@@ -1,0 +1,21 @@
+PulseAPI Authentication Guide
+===========================
+
+1. API Key Types
+PulseAPI uses two kinds of keys:
+- Publishable keys start with `pk_live_` and are safe for client-side telemetry only.
+- Secret keys start with `sk_live_` and grant full read/write access to workspace data.
+
+2. Request Headers
+Every authenticated request MUST include the custom header:
+    X-Pulse-Key: <your_api_key>
+Do not send PulseAPI keys inside the standard Authorization Bearer header; requests using Bearer tokens will be rejected with HTTP 401.
+
+3. Key Rotation Policy
+Workspace admins should rotate secret keys every 90 days. When you generate a replacement key in the Dashboard under Settings > Security > Rotate Key, the old key remains active for a 24-hour grace period before automatic revocation.
+
+4. Rate Limits by Plan
+- Free Sandbox: 30 requests per minute
+- Starter Plan: 120 requests per minute
+- Pro Plan: 1,500 requests per minute
+Requests exceeding your plan limit receive HTTP 429 with a Retry-After header in seconds.

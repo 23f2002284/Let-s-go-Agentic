@@ -1,6 +1,16 @@
 # Dependencies for Agentic Concepts exploration with Gemini & LangChain/LangGraph
 langchain-google-genai
+google-ai-generativelanguage>=0.7,<1
 langgraph
 langchain-core
+langchain-text-splitters
+langchain-chroma
+chromadb
+sentence-transformers
+mcp
+httpx
+Jinja2
+PyYAML
 pydantic
 python-dotenv
+pytest

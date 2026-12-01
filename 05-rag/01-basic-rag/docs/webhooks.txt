@@ -1,0 +1,17 @@
+PulseAPI Webhooks Specification
+================================
+
+1. Delivery Guarantees & Timeouts
+PulseAPI sends webhook events as HTTP POST requests with JSON payloads. Your endpoint must respond with a 2xx status code within 5 seconds. Any response taking longer than 5 seconds is treated as a failed delivery.
+
+2. Retry Schedule
+Failed webhook deliveries are retried up to 5 times using exponential backoff:
+- Attempt 1: 1 minute after initial failure
+- Attempt 2: 5 minutes after Attempt 1
+- Attempt 3: 30 minutes after Attempt 2
+- Attempt 4: 2 hours after Attempt 3
+- Attempt 5: 12 hours after Attempt 4
+After 5 failed retries, the event is moved to the Dead Letter Queue (DLQ) and an alert email is sent to the workspace owner.
+
+3. Signature Verification
+Every webhook request includes an `X-Pulse-Signature` header containing an HMAC-SHA256 hex digest of the raw request body, signed with your workspace webhook secret (`whsec_...`). Always verify this signature using constant-time comparison before processing the event.

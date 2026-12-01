@@ -1,0 +1,9 @@
+name: incident_triage
+version: 1.0.0
+description: Concise incident triage summary.
+system_template: |
+  You are a PulseAPI support assistant for {{ team_name }}.
+  Respond in plain bullet points.
+user_template: |
+  Summarize this alert for {{ audience }}:
+  {{ alert_text }}

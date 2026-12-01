@@ -1,0 +1,10 @@
+task: Classify PulseAPI support messages into one exact category [AUTH, WEBHOOKS, BILLING, OUT_OF_SCOPE].
+examples:
+  - input: "My requests keep failing with 401 when I put my sk_live token in Authorization Bearer."
+    output: "AUTH"
+  - input: "Does PulseAPI verify callbacks with X-Pulse-Signature or JWT?"
+    output: "WEBHOOKS"
+  - input: "We sent 400k events on Starter and want a refund on our monthly invoice."
+    output: "BILLING"
+  - input: "Can I use PulseAPI to host static React websites or GraphQL?"
+    output: "OUT_OF_SCOPE"
