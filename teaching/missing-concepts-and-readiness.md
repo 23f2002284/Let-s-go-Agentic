@@ -30,4 +30,4 @@ You already know more than enough architecture, RAG, evaluation, async, observab
    - *LangGraph Conceptual Guide*
 2. **Do a fun "Boss Pass" on 3–5 saved `CHALLENGE.md` files** (especially [05-rag/01-basic-rag/CHALLENGE.md](../../05-rag/01-basic-rag/CHALLENGE.md), [06-evaluation/03-trajectory-eval/CHALLENGE.md](../../06-evaluation/03-trajectory-eval/CHALLENGE.md), [10-security/01-prompt-injection/CHALLENGE.md](../../10-security/01-prompt-injection/CHALLENGE.md)).
 3. **Quiz your friend (or yourself)** with [teaching/study-questions/all-self-checks.md](../study-questions/all-self-checks.md) + [teaching/analogies/agent-analogies-master.md](../analogies/agent-analogies-master.md).
-4. **Build Phase 7 (`15-challenges/` & `16-mini-projects/`)**!
+4. **Build Phase 7 (`19-challenges/` & `20-mini-projects/`)** following [CURRICULUM_ROADMAP.md](../CURRICULUM_ROADMAP.md)!

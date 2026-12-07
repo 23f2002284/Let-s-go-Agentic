@@ -1,7 +1,7 @@
 # ✅ AI Agent Mastery — TODO Tracker
 
-> Living task list extracted from [MASTER_PLAN.md](../../../.gemini/antigravity-cli/brain/cce8bd9a-d19d-4d78-94e9-3576118d97e2/MASTER_PLAN.md)
-> Update this file as you work. Check boxes as you go. Add notes inline.
+> Living task list synced with [CURRICULUM_ROADMAP.md](CURRICULUM_ROADMAP.md) (our full multi-domain LangChain v1+, LangGraph & DeepAgents step-by-step guide).
+> Update this file and [CURRICULUM_ROADMAP.md](CURRICULUM_ROADMAP.md) as you check off each lesson, challenge, mini-project, and capstone.
 
 ---
 
@@ -100,22 +100,27 @@
 
 ---
 
-## 🔴 Phase 7 — Real Work
+## 🔴 Phase 7 — Real Work & Multi-Domain Tracks (`19`–`21`)
 
-### 7.1 · Challenge Quest Bank (Standalone Challenges)
-- [ ] 🧩 **Challenge A — The Debugger** (extend Quest 6 reflection agent with `parse_traceback`)
-- [ ] 🧩 **Challenge B — The Research Synthesizer** (3 paper URLs → synthesis)
-- [ ] 🧩 **Challenge C — The PR Reviewer** (GitHub diff → structured review)
-- [ ] 🧩 **Challenge D — The Meeting Minutes Agent** (transcript → decisions + action items)
-- [ ] 🧩 **Challenge E — The Autonomous Fixer** (broken project → iterative fix loop)
-- [ ] 🧩 **Challenge F — The Interview Coach** (AI interviewer with scoring)
+> Detailed briefs, domains, and verification rules live in [CURRICULUM_ROADMAP.md](CURRICULUM_ROADMAP.md).
 
-### 7.2 · Mini Projects
-- [ ] **MP-1:** CLI Research Agent (RAG + Async + Streaming)
-- [ ] **MP-2:** Code Review Bot (GitHub webhook + structured review + post as comment)
-- [ ] **MP-3:** Study Buddy Agent (PDF → flashcards + quiz, RAG + Memory + Eval)
-- [ ] **MP-4:** Daily Standup Bot (GitHub commits + calendar + todos → standup)
-- [ ] **MP-5:** Agent Debugger (logs → diagnosis + fix suggestion)
+### 7.1 · Standalone Challenges ([19-challenges/README.md](19-challenges/README.md))
+- [ ] 🧩 **Challenge A — Self-Healing Repo Fixer** *(SWE)*
+- [ ] 🧩 **Challenge B — Parallel Multi-Pass PR Reviewer** *(SWE / Security)*
+- [ ] 🧩 **Challenge C — On-Call SRE Incident Detective** *(SRE)*
+- [ ] 🧩 **Challenge D — Crash-Proof Order & Payment Reconciler** *(FinOps)*
+- [ ] 🧩 **Challenge E — The 200KB Context-Bomb Survival Test** *(Data / SQL)*
+- [ ] 🧩 **Challenge F — Automated Red-Team Security Harness** *(Security)*
+- [ ] 🧩 **Challenge G — Adaptive System-Design Interviewer** *(Coaching)*
+- [ ] 🧩 **Challenge H — Visual UI Bug Hunter** *(Browser / Vision)*
+
+### 7.2 · Mini Projects ([20-mini-projects/README.md](20-mini-projects/README.md))
+- [ ] **MP-1:** Constraint-Based Travel & Event Logistics Planner *(Logistics)*
+- [ ] **MP-2:** MCP Code-Review & Secret-Guard Bot *(SWE / Security)*
+- [ ] **MP-3:** Natural-Language DuckDB/SQL Data Analyst *(Data)*
+- [ ] **MP-4:** Agent Trace & Cost Autopsy CLI *(Observability / FinOps)*
+- [ ] **MP-5:** Durable FinOps Refund & Compliance Desk *(FinOps / Serving)*
+- [ ] **MP-6:** Multimodal Spec-to-E2E-Tests Agent *(Vision / QA)*
 
 ### 7.3 · Open-Source Contributions
 - [ ] Fork LangChain, find a `good first issue`, submit a docstring/type-hint PR
@@ -124,13 +129,28 @@
 
 ---
 
-## ⭐ Phase 8 — Capstone Portfolio
+## ⭐ Phase 8 — Capstone Portfolio ([21-capstones/README.md](21-capstones/README.md))
 
-- [ ] **Capstone 1:** Coding Agent (write → execute → fix loop, streaming output)
-- [ ] **Capstone 2:** Research Assistant Agent (search → RAG → synthesize → cite)
-- [ ] **Capstone 3:** Personal Productivity Agent (calendar + email + priorities)
-- [ ] **Capstone 4:** Multi-Agent Debate System (Advocate + Devil's Advocate + Judge)
-- [ ] **Capstone 5:** RAG Knowledge Base Agent (chat over your own docs, with tracing)
+- [ ] **Capstone 1 — *Forge*:** Sandboxed Deep-Coding & Migration Agent *(SWE)*
+- [ ] **Capstone 2 — *Sentinel*:** Durable FinOps & SRE Remediation Control Plane *(FinOps / SRE)*
+- [ ] **Capstone 3 — *Chronicle*:** Multi-Source Intelligence & Fact-Check Analyst *(Data / Research)*
+- [ ] **Capstone 4 — *Maestro*:** Self-Improving Skill-Based Agent Platform *(Platform / Ops)*
+- [ ] **Capstone 5 — *Navigator*:** Multimodal Browser & Visual QA Operator *(Browser / Vision)*
+
+---
+
+## 🟣 Phase 6.5–6.8 — New Framework Modules (`15`–`18` + `04`/`05`/`07`/`12` Additions)
+
+> Track every individual module, challenge, and `T-15`..`T-22` concept card in [CURRICULUM_ROADMAP.md](CURRICULUM_ROADMAP.md).
+
+- [x] `01`–`04` `README.md` & `CHALLENGE.md` backfill (all 10 Quest modules)
+- [x] `04-03` Durable HITL (`SqliteSaver` + `interrupt()`) & `04-04` Idempotency + Sagas
+- [x] `05-04` Hybrid BM25 + RRF, `07-04` Streaming Modes, `12-04` LangGraph `BaseStore`
+- [x] `15-langchain-v1-harness/` (`01`–`05`: `create_agent`, Middleware, `ToolRuntime`, Compaction, Structured Output)
+- [x] `16-langgraph-advanced/` (`01`–`05`: `Send`, `Command`, Subgraphs, Functional API, `RemainingSteps`)
+- [x] `17-deep-agents/` (`01`–`06`: `create_deep_agent`, `write_todos`, Backends, Eviction, SubAgents, Skills, `interrupt_on`)
+- [x] `18-multimodal-and-serving/` (`01`–`03`: Vision/PDFs, Playwright QA, FastAPI SSE)
+- [x] Teaching Cards `T-15` through `T-22`
 
 ---
 

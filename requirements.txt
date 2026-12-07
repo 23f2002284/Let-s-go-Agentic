@@ -1,14 +1,22 @@
-# Dependencies for Agentic Concepts exploration with Gemini & LangChain/LangGraph
+# Dependencies for Agentic Concepts exploration with Gemini, LangChain v1+, LangGraph, and DeepAgents
+langchain>=1.0
 langchain-google-genai
 google-ai-generativelanguage>=0.7,<1
-langgraph
+langgraph>=1.0
+langgraph-checkpoint-sqlite
+deepagents
 langchain-core
 langchain-text-splitters
 langchain-chroma
 chromadb
 sentence-transformers
+rank-bm25
 mcp
 httpx
+fastapi
+uvicorn[standard]
+duckdb
+playwright
 Jinja2
 PyYAML
 pydantic

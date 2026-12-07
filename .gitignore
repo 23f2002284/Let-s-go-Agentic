@@ -28,3 +28,7 @@ chroma_db/
 
 # Test cache
 .pytest_cache/
+
+# Offloaded tool artifacts
+artifacts/
+screenshots/

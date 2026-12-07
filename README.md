@@ -80,25 +80,37 @@ A structured, hands-on guide and codebase exploring AI Agent architectures, patt
 
 ---
 
-## 📂 Proposed Repository Structure
+## 📂 Repository Structure & Roadmap
+
+> **Master One-by-One Tracker:** See [CURRICULUM_ROADMAP.md](CURRICULUM_ROADMAP.md) (and [TODOS.md](TODOS.md)) for the full multi-domain checklist covering LangChain v1+, LangGraph, DeepAgents, Challenges, Mini Projects, and Capstones.
 
 ```text
 agentic concepts/
 ├── README.md
+├── CURRICULUM_ROADMAP.md            # Master step-by-step completion tracker
+├── TODOS.md
 ├── requirements.txt
 ├── .env.example
-├── 01-fundamentals/
-│   ├── 01-tool-calling/
-│   ├── 02-react-loop-from-scratch/
-│   └── 03-memory-management/
+├── 01-fundamentals/                 # 01–04: Core agent patterns & durable control
 ├── 02-agent-patterns/
-│   ├── 01-router-agent/
-│   ├── 02-plan-and-solve/
-│   └── 03-reflection-and-critique/
 ├── 03-multi-agent/
-│   ├── 01-orchestrator-workers/
-│   └── 02-agent-hand-offs/
-└── 04-production-and-control/
-    ├── 01-human-in-the-loop/
-    └── 02-stateful-graphs/
+├── 04-production-and-control/
+├── 05-rag/                          # 05–14: Depth & production engineering
+├── 06-evaluation/
+├── 07-async/
+├── 08-observability/
+├── 09-real-tools/
+├── 10-security/
+├── 11-prompting/
+├── 12-memory/
+├── 13-protocols/
+├── 14-cost/
+├── 15-langchain-v1-harness/         # Modern LangChain v1+ Middleware & ToolRuntime
+├── 16-langgraph-advanced/           # Send, Command, Subgraphs, Functional API
+├── 17-deep-agents/                  # DeepAgents: todos, VFS backends, skills, eviction
+├── 18-multimodal-and-serving/       # Vision/PDFs, Playwright loops, FastAPI SSE
+├── 19-challenges/                   # Standalone multi-domain challenges (A–H)
+├── 20-mini-projects/                # 2–5 day multi-domain boss fights (MP-1..MP-6)
+├── 21-capstones/                    # Stand-out portfolio flagships (1–5)
+└── teaching/                        # Concept cards, analogies & self-check quizzes
 ```
