@@ -1,0 +1,4 @@
+{"timestamp": "2026-12-20T12:58:02.563127+00:00", "tool_name": "check_server_status", "args": {"server_id": "srv-01"}, "risk_tier": "READ", "decision": "auto_approved"}
+{"timestamp": "2026-12-20T12:58:04.242391+00:00", "tool_name": "scale_replicas", "args": {"service": "auth-api", "count": 3}, "risk_tier": "WRITE", "decision": "auto_approved_warning"}
+{"timestamp": "2026-12-20T12:58:26.189814+00:00", "tool_name": "scale_replicas", "args": {"service": "auth-api", "count": 10}, "risk_tier": "WRITE", "decision": "approved"}
+{"timestamp": "2026-12-20T12:58:31.821133+00:00", "tool_name": "reboot_server", "args": {"server_id": "srv-01"}, "risk_tier": "DESTRUCTIVE", "decision": "approved"}

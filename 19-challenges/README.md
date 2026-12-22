@@ -1,6 +1,6 @@
 # Standalone Boss Challenges (`19-challenges/`)
 
-Eight standalone real-world agent challenges to build from scratch (zero starter boilerplate) after finishing Stages 1–7 in [README.md](../README.md):
+Eight standalone real-world agent challenges to build from scratch (zero starter boilerplate) after finishing Phases 1–8 in [README.md](../README.md):
 
 1. **Challenge A — Self-Healing Repo Fixer** *(SWE)*: Parse tracebacks, edit code safely inside a sandbox, run `pytest` iteratively until green (max 10 iterations).
 2. **Challenge B — Parallel Multi-Pass PR Reviewer** *(SWE / Security)*: Fan out across files (`Send(...)`) for naming/style, bugs, and security checks; merge into a typed Pydantic review.

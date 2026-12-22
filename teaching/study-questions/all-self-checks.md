@@ -133,3 +133,18 @@ All concept self-check questions compiled in one place for solo review and frien
   *In `CRAG`, why must `CORRECT + INCORRECT` stay on local sentence refinement instead of triggering external web fallback, and what separates `IsSup` (faithfulness/citations) from `IsUse` (utility) in `Self-RAG`?*
 - **T-28 — LangGraph Production Internals, Full-Spec `FastMCP` & Dynamic Prioritization:**  
   *How do `get_state_history` + `update_state(..., as_node=...)` and `CachePolicy(InMemoryCache)` avoid re-running upstream nodes, why must multi-server MCP clients prefix tools (`ops__`/`billing__`), and why does dynamic `(value * urgency) / (effort * risk)` re-ranking beat a static queue on incident triage?*
+
+---
+
+## Phase 10 · Stanford CS329Z Additions (`24-cs329z-additions/`)
+
+- **`24-01` — `ColBERT` Late Interaction (`MaxSim`) & `RAPTOR` Hierarchical RAG:**  
+  *Why does single-vector bi-encoder (`DPR`) mean pooling dilute multi-aspect queries buried in boilerplate, how does `ColBERT` avoid cross-encoder query-time cost, and why does `RAPTOR` search a collapsed tree (`Level 0` + `Level 1+`) instead of root summaries only?*
+- **`24-02` — `ReWOO`, `MAST` Failure Taxonomy & Multi-Agent Scaling Laws:**  
+  *How does `ReWOO` cut `ReAct`'s sequential LLM round-trips via `#E1` placeholder resolution, what are the 3 `MAST` multi-agent failure meta-categories, and when does a single agent beat a 4-agent team?*
+- **T-29 · Declarative `DSPy`, `MIPROv2` & `GEPA` Optimization (`24-03`):**  
+  *Why does supplying explicit textual diagnostics inside `GEPAFeedbackMetric` enable `dspy.GEPA` to outperform naive scalar-reward optimization in fewer rollouts, and how does Pareto selection prevent prompt bloat?*
+- **T-30 · Data Flywheels, `4-Tuple` Evals, Criteria Drift & `AutoLibra` (`24-04`):**  
+  *What four invariants belong in every rigorous benchmark task (`4-Tuple`), what causes Criteria Drift between pre-written rubrics and post-hoc human trace reviews, and how does `AutoLibra` close that gap?*
+- **T-31 · Contextual Integrity (`PrivacyLens`), `MAST`, `ColBERT` & Proactive `GUM` (`24-05`, `24-06`):**  
+  *Why can a workplace assistant pass every regex PII detector yet still fail a `PrivacyLens` check, how can quasi-identifiers re-identify anonymized summaries (`k-anonymity`), and how does Horvitz Expected Utility decide between `SILENT_NOOP`, `BACKGROUND_PREP`, and `PROACTIVE_SUGGEST`?*

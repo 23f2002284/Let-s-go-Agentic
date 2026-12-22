@@ -44,11 +44,10 @@ class IncidentTriageReport(BaseModel):
         return cleaned
 
 
-def triage_incident(raw_report: str, api_key: str) -> IncidentTriageReport:
+def triage_incident(raw_report: str) -> IncidentTriageReport:
     """Invoke Gemini with include_raw=True so schema/parse failures fail loudly."""
     llm = ChatGoogleGenerativeAI(
         model=CHAT_MODEL,
-        google_api_key=api_key,
         temperature=0,
     ).with_structured_output(IncidentTriageReport, include_raw=True)
 
@@ -91,7 +90,7 @@ def main() -> None:
     ]
 
     for label, text in alerts:
-        report = triage_incident(text, api_key)
+        report = triage_incident(text)
         print(f"\n=== {label} ===")
         print(report.model_dump_json(indent=2))
         assert isinstance(report, IncidentTriageReport)

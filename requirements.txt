@@ -22,3 +22,4 @@ PyYAML
 pydantic
 python-dotenv
 pytest
+dspy>=3.0

@@ -36,3 +36,6 @@ screenshots/
 # External heavy course slide PDFs (Markdown digests & insights stay tracked)
 resources/cmu-11-768/**/*.pdf
 resources/cmu-11-768/**/*.pptx
+resources/stanford-cs329z/**/*.pdf
+resources/stanford-cs329z/**/*.pptx
+resources/stanford-cs329z/assignments/assignment1-harness/data/
